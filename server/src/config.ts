@@ -1,0 +1,1 @@
+export const JWT_KEY = "ayushsinghal3010";
